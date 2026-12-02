@@ -12,6 +12,7 @@
   </nav>
   <div class="header-tools">
     <a class="language-link" href="{% if current_lang == 'es-MX' %}{{ page.translation_url | default: '/en/' | relative_url }}{% else %}{{ page.translation_url | default: '/es/' | relative_url }}{% endif %}" lang="{% if current_lang == 'es-MX' %}en{% else %}es-MX{% endif %}" hreflang="{% if current_lang == 'es-MX' %}en{% else %}es-MX{% endif %}" aria-label="{% if current_lang == 'es-MX' %}View in English{% else %}Ver en español de México{% endif %}">{% if current_lang == 'es-MX' %}EN{% else %}ES{% endif %}</a>
+    <button class="text-size-toggle" type="button" aria-pressed="false" data-text-size data-label-normal="{% if current_lang == 'es-MX' %}Texto más grande{% else %}Larger text{% endif %}" data-label-large="{% if current_lang == 'es-MX' %}Texto normal{% else %}Normal text{% endif %}">{% if current_lang == 'es-MX' %}Texto más grande{% else %}Larger text{% endif %}</button>
     <button class="theme-toggle" type="button" aria-label="{% if current_lang == 'es-MX' %}Cambiar tema claro u oscuro{% else %}Switch light or dark theme{% endif %}" aria-pressed="false" data-theme-toggle><span aria-hidden="true" class="theme-icon">◐</span><span class="theme-label">{% if current_lang == 'es-MX' %}Tema{% else %}Theme{% endif %}</span></button>
   </div>
 </header>

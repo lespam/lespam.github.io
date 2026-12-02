@@ -1,0 +1,10 @@
+<div class="doors" id="doors">
+  <div class="section-heading"><h2 id="doors-title">{% if page.lang == 'es-MX' %}¿Qué te trae por aquí?{% else %}What brings you here?{% endif %}</h2><p class="section-intro">{% if page.lang == 'es-MX' %}Elige una puerta. Te llevo a lo que más te sirve.{% else %}Pick a door. I will take you to what helps you most.{% endif %}</p></div>
+  <ul class="door-list">
+    <li><a class="door" href="#about" data-door="know"><span class="door-title">{% if page.lang == 'es-MX' %}Conocer a Leslie{% else %}Get to know Leslie{% endif %}</span><span class="door-text">{% if page.lang == 'es-MX' %}Quién soy y cómo trabajo.{% else %}Who I am and how I work.{% endif %}</span></a></li>
+    <li><a class="door" href="#projects" data-door="learn"><span class="door-title">{% if page.lang == 'es-MX' %}Aprender{% else %}Learn{% endif %}</span><span class="door-text">{% if page.lang == 'es-MX' %}Proyectos y demos para estudiar.{% else %}Projects and demos to study.{% endif %}</span></a></li>
+    <li><a class="door" href="#levels" data-door="work"><span class="door-title">{% if page.lang == 'es-MX' %}Trabajar con Leslie{% else %}Work with Leslie{% endif %}</span><span class="door-text">{% if page.lang == 'es-MX' %}Mentoría y auditoría de calidad.{% else %}Mentoring and quality audits.{% endif %}</span></a></li>
+  </ul>
+  <p class="door-status" role="status" aria-live="polite" data-door-status></p>
+  <p><button type="button" class="text-link door-reset" data-door-reset hidden>{% if page.lang == 'es-MX' %}Mostrar todos los proyectos{% else %}Show all projects{% endif %}</button></p>
+</div>

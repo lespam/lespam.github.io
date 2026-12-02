@@ -199,3 +199,21 @@ section[id] { padding-top: 5rem; scroll-margin-top: 4.5rem; }
   .hero-portrait img, .hero-portrait::before { animation: none; }
   .project-card:hover, .post-card:hover, .experience-card:hover, .skill-card:hover { transform: none; }
 }
+
+/* Interactivo: puertas, niveles, texto grande */
+html.text-large { font-size: 125%; }
+.text-size-toggle { min-height: 44px; padding: 0 .9rem; border: 1px solid $border; border-radius: 8px; background: $surface; color: $ink; font: inherit; font-weight: 700; cursor: pointer; }
+.text-size-toggle[aria-pressed="true"] { background: $brand-dark; color: $surface; }
+.door-list, .level-list, .next-list, .universe-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.door { display: block; min-height: 44px; height: 100%; padding: 1.25rem; border: 2px solid $border; border-radius: 12px; background: $surface; color: $ink; text-decoration: none; }
+.door:hover, .door:focus-visible { border-color: $brand; }
+.door-title { display: block; font-size: 1.25rem; font-weight: 700; color: $brand-dark; }
+.door-text { display: block; margin-top: .35rem; color: $muted; }
+.door-status { min-height: 1.5rem; color: $muted; }
+.door-reset { background: none; border: 0; padding: .5rem 0; min-height: 44px; font: inherit; cursor: pointer; }
+.project-card[hidden] { display: none; }
+.level-card, .universe-card, .next-list li { padding: 1.25rem; border: 1px solid $border; border-radius: 12px; background: $surface; }
+.level-num { margin: 0; color: $brand-dark; font-weight: 700; }
+.level-card h3, .universe-card h3 { margin: .25rem 0 .5rem; }
+.level-price, .pending { color: $muted; font-weight: 700; }
+.next-list { grid-template-columns: 1fr; }

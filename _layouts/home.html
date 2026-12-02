@@ -5,6 +5,9 @@ layout: default
 <main id="main-content">
   {% include header.html %}
   <div class="page-content">
+    <section id="doors-section" aria-labelledby="doors-title">
+      {% include doors.html %}
+    </section>
     <section id="about" aria-labelledby="about-title">
       {% include about.html %}
     </section>
@@ -18,6 +21,10 @@ layout: default
     <section id="projects" aria-labelledby="projects-title">
       {% include projects.html %}
     </section>
+    <span id="niveles"></span>
+    <section id="levels" aria-labelledby="levels-title">{% include levels.html %}</section>
+    <section id="next" aria-labelledby="next-title">{% include next.html %}</section>
+    <section id="universe" aria-labelledby="universe-title">{% include universe.html %}</section>
     <section id="writing" aria-labelledby="writing-title">{% include recent-posts.html %}</section>
     <span id="contacto"></span>
     <section id="contact" aria-labelledby="contact-title">
