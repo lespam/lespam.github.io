@@ -37,6 +37,16 @@
   });
   if (reset) reset.addEventListener('click', function () { filter(null); });
 
+  // Aparecer al hacer scroll (solo si no se pidió reducir movimiento)
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calm && 'IntersectionObserver' in window) {
+    root.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.section-heading, .project-card, .door, .post-card, .career-item, .skill-card').forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+  }
+
   // Reducir movimiento
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('lottie-player').forEach(function (p) { p.removeAttribute('autoplay'); p.removeAttribute('loop'); });
