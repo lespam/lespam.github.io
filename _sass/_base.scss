@@ -217,3 +217,14 @@ html.text-large { font-size: 125%; }
 .level-card h3, .universe-card h3 { margin: .25rem 0 .5rem; }
 .level-price, .pending { color: $muted; font-weight: 700; }
 .next-list { grid-template-columns: 1fr; }
+
+/* Animaciones suaves (se apagan con "reducir movimiento") */
+@media (prefers-reduced-motion: no-preference) {
+  .project-card, .door, .post-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .project-card:hover, .door:hover, .door:focus-visible, .post-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(15, 76, 129, .16); }
+  .project-card img { transition: transform .5s ease; }
+  .project-card:hover img { transform: scale(1.04); }
+  .project-card { overflow: hidden; }
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.is-visible { opacity: 1; transform: none; }
+}
