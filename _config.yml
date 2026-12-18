@@ -26,3 +26,7 @@ github_username:  lespam
 # gplus_username:  lorem_ipsum
 
 exclude: ['src' , 'node_modules']
+
+# Analítica y SEO (Microsoft)
+clarity_id: "zv6ayg85cm"
+bing_verification: "FD7138CBECF2D3E3F9919DE9D1E76077"
