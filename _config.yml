@@ -30,5 +30,5 @@ github_username:  lespam
 exclude: ['src' , 'node_modules']
 
 # Analítica y SEO (Microsoft). Llena estos valores cuando los tengas.
-clarity_id: ""          # ID del proyecto de Microsoft Clarity
+clarity_id: "zv6ayg85cm"          # ID del proyecto de Microsoft Clarity
 bing_verification: ""   # código msvalidate.01 de Bing Webmaster Tools
