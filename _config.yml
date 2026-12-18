@@ -31,4 +31,4 @@ exclude: ['src' , 'node_modules']
 
 # Analítica y SEO (Microsoft). Llena estos valores cuando los tengas.
 clarity_id: "zv6ayg85cm"          # ID del proyecto de Microsoft Clarity
-bing_verification: ""   # código msvalidate.01 de Bing Webmaster Tools
+bing_verification: "FD7138CBECF2D3E3F9919DE9D1E76077"   # código msvalidate.01 de Bing Webmaster Tools
